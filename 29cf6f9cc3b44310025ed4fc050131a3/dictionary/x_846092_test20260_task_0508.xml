@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8140b310c3f44310025ed4fc05013139" label="task_0508" max_length="40" name="x_846092_test20260_task_0508" type="collection">
+        <element label="tel" max_length="40" name="tel" type="string"/>
+        <element label="name" max_length="40" name="name" type="string"/>
+    </element>
+</database>
